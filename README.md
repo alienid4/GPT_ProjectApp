@@ -8,7 +8,7 @@
 
 每一版只出一個包：`patch_projectapp_<版本>_<yyyymmddHHMM>.tar.gz`（內含完整安裝包約 85 MB，超過 50 MB 所以放在 Releases 頁面該版本的附件；同名 `.sha256` 可先核對）。
 
-**下載 Releases 裡的 `patch_projectapp_*.tar.gz` → 放 /tmp → 執行 up-patch。** 目前最新：[full-2.002.8](https://github.com/alienid4/GPT_ProjectApp/releases/tag/full-2.002.8)（`patch_projectapp_2.002.8_202612010935.tar.gz`）。不用再分修補包或完整包，也不用帶參數：
+**下載 Releases 裡的 `patch_projectapp_*.tar.gz` → 放 /tmp → 執行 up-patch。** 目前最新：[full-2.003.0](https://github.com/alienid4/GPT_ProjectApp/releases/tag/full-2.003.0)（`patch_projectapp_2.003.0_202612011441.tar.gz`）。不用再分修補包或完整包，也不用帶參數：
 
 ```bash
 # 1. 把 patch_projectapp_<版本>_<時間>.tar.gz 放進 /tmp
